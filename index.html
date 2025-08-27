@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./mobile.css">
+    <title>Clima Hoje</title>
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="left-column">
+            <nav class="navbar-container">
+                <img src="./assets/logo.svg" alt="Logo do Clima Hoje" class="logo">
+                <input type="text" name="city" class="search-input" placeholder="Procure por cidades">
+            </nav>
+            <div class="showcase-container">
+                <div class="showcase-text">
+                    <h2>São Paulo</h2>
+                    <p>Chance de Chuva 0%</p>
+                    <h2>25°C</h2>
+                </div>
+                <img src="./assets/sun-clouds-logo.svg" alt="Sol com poucas nuvens" class="showcase-image">
+            </div>
+            <div class="weather-forecast-container">
+                <div class="forecast-item">
+                    <p>6:00 AM</p>
+                    <div class="item-image">
+                        <img src="./assets/sun-clouds.svg" alt="Sol com poucas nuvens">
+                    </div>
+                    <p>26°C</p>
+                </div>
+                <div class="forecast-item">
+                    <p>9:00 AM</p>
+                    <div class="item-image">
+                        <img src="./assets/sun-clouds.svg" alt="Sol com poucas nuvens"
+                            style="width: 89px; height:86px ;">
+                    </div>
+                    <p>26°C</p>
+                </div>
+                <div class="forecast-item">
+                    <p>12:00 PM</p>
+                    <div class="item-image">
+                        <img src="./assets/sun.svg" alt="Dia ensolarado">
+                    </div>
+                    <p>28°C</p>
+                </div>
+                <div class="forecast-item">
+                    <p>3:00 PM</p>
+                    <div class="item-image">
+                        <img src="./assets/sun.svg" alt="Dia ensolarado">
+                    </div>
+                    <p>30°C</p>
+                </div>
+                <div class="forecast-item">
+                    <p>6:00 PM</p>
+                    <div class="item-image">
+                        <img src="./assets/clouds.svg" alt="Nuvens" style="width: 89px; height:86px ;">
+                    </div>
+                    <p>27°C</p>
+                </div>
+                <div class="forecast-item">
+                    <p>9:00 PM</p>
+                    <div class="item-image">
+                        <img src="./assets/moon-clouds.svg" alt="Lua com poucas nuvens"
+                            style="width: 89px; height: 86px;">
+                    </div>
+                    <p>26°C</p>
+                </div>
+            </div>
+
+            <div class="weather-details-container">
+                <div class="weather-details-item">
+                    <div class="item-termic">
+                        <p>Sensação Térmica</p>
+                        <div class="termic-value">
+                            <img src="./assets/icons/thermal.svg" alt="Termômetro">
+                            <p>30º</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="weather-details-item">
+                    <div class="item-termic">
+                        <p>Chance de Chuva</p>
+                        <div class="termic-value">
+                            <img src="./assets/icons/drop-of-water.svg" alt="Chuva">
+                            <p>0%</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="weather-details-item">
+                    <div class="item-termic">
+                        <p>Vento</p>
+                        <div class="termic-value">
+                            <img src="./assets/icons/wind.svg" alt="Vento">
+                            <p>2</p>
+                            <div style="display: flex; align-items: center;">
+                                <span style="font-weight: bold;">km/h</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="weather-details-item">
+                    <div class="item-termic">
+                        <p>Índice UV</p>
+                        <div class="termic-value">
+                            <img src="./assets/icons/sun-icon.svg" alt="Índice UV">
+                            <p>4</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right-column">
+            <div class="weekly-forecast-container">
+                <div class="weekly-item">
+                    <div class="day-info">
+                        <p>Segunda</p>
+                    </div>
+                    <img src="./assets/sun-clouds.svg" alt="Dia com muitas nuvens">
+                    <span>28°C</span>
+                    <p>23</p>
+                </div>
+                <div class="weekly-item">
+                    <div class="day-info">
+                        <p>Terça</p>
+                    </div>
+                    <img src="./assets/sun.svg" alt="Dia ensolarado">
+                    <span>33°C</span>
+                    <p>27</p>
+                </div>
+                <div class="weekly-item">
+                    <div class="day-info">
+                        <p>Quarta</p>
+                    </div>
+                    <img src="./assets/sun.svg" alt="Dia ensolarado">
+                    <span>32°C</span>
+                    <p>26</p>
+                </div>
+                <div class="weekly-item">
+                    <div class="day-info">
+                        <p>Quinta</p>
+                    </div>
+                    <img src="./assets/sun-clouds-weekly.svg" alt="Dia ensolarado com poucas nuvens">
+                    <span>30°C</span>
+                    <p>24</p>
+                </div>
+                <div class="weekly-item">
+                    <div class="day-info">
+                        <p>Sexta</p>
+                    </div>
+                    <img src="./assets/clouds.svg" alt="Dia nublado">
+                    <span>28°C</span>
+                    <p>23</p>
+                </div>
+                <div class="weekly-item">
+                    <div class="day-info">
+                        <p>Sábado</p>
+                    </div>
+                    <img src="./assets/rain.svg" alt="Dia chuvoso">
+                    <span>26°C</span>
+                    <p>20</p>
+                </div>
+                <div class="weekly-item">
+                    <div class="day-info">
+                        <p>Domingo</p>
+                    </div>
+                    <img src="./assets/sun-clouds-weekly.svg" alt="Dia ensolarado com muitas nuvens">
+                    <span>30°C</span>
+                    <p>25</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="footer-container">© 2025 Denilso Ferreira Leite - Todos os direitos reservados</footer>
+</body>
+
+</html>

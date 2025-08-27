@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: #e2eaf5;
+}
+
+body {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.app-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+}
+
+/*ShowCase*/
+.showcase-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px 0 40px;
+}
+
+.showcase-text>h2:first-child {
+    font-size: 3.125rem;
+    font-weight: 700;
+    color: #2a394f;
+}
+
+.showcase-text>h2:last-child {
+    font-size: 5.125rem;
+    font-weight: 700;
+    color: #2a394f;
+}
+
+.showcase-text>p {
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #9aa0a8;
+}
+
+.showcase-container {
+    display: flex;
+
+}
+
+.showcase-image {
+    animation-name: float;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/*Weather Forecast*/
+.weather-forecast-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: linear-gradient(90.28deg, #007DFE 0.22%, #3AA2FF 99.76%);
+    border-radius: 30px;
+    box-shadow: 0px 30px 50px -19px #017EFE80;
+}
+
+.forecast-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 0;
+    gap: 10px;
+}
+
+.item-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.forecast-item>p:first-child {
+    color: #FFF;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.forecast-item>p:last-child {
+    color: #FFF;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+/*Probability of Precipitation*/
+
+.weather-details-container {
+    display: grid;
+    grid-template-columns: repeat(4, 220px);
+    grid-column-gap: 15px;
+    margin: 40px 0;
+}
+
+.weather-details-item {
+    background-color: #FFF;
+    display: flex;
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 40px;
+    box-shadow: 0px 30px 50px -19px #0000001A;
+    gap: 15px;
+}
+
+.termic-value {
+    display: flex;
+    align-items: center;
+    margin-left: 4px;
+}
+
+.termic-value>p {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2a394f
+}
+
+.termic-value>img {
+    width: 35px;
+    height: 35px;
+}
+
+.item-termic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.item-termic>p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #8f8f8f;
+}
+
+/*Weekly Forecast*/
+.weekly-forecast-container {
+    display: flex;
+    width: 85%;
+    margin-left: 5rem;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: linear-gradient(90.28deg, #fffefe 0.22%, #eff3f8 99.76%);
+    box-shadow: 0px 30px 50px -19px #0000001A;
+    margin-top: 6rem;
+    border-radius: 40px;
+}
+
+.weekly-item {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 21px 55px;
+}
+
+.weekly-item>img {
+    width: 79px;
+    height: 69px;
+}
+
+.day-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100px;
+}
+
+.day-info>p:first-child {
+    font-size: 18px;
+    font-weight: 500;
+    color: #8f8f8f
+}
+
+.weekly-item>p {
+    margin-left: 0.875rem;
+    font-size: 18px;
+    font-weight: 500;
+    color: #8f8f8f;
+}
+
+.weekly-item>span {
+    font-size: 18px;
+    font-weight: 500;
+    color: #2A394F;
+}
+
+/*Utilidades*/
+
+.logo {
+    height: 40px;
+    margin-right: 1rem;
+}
+
+.search-input {
+    flex: 1;
+    padding: 1rem;
+    border: none;
+    border-radius: 15px;
+    background-color: #fdfffe;
+    color: #232323;
+}
+
+.search-input:focus {
+    outline: 2px solid #3aa2ff;
+}
+
+.search-input::placeholder {
+    color: #b1b8c0;
+}
+
+.footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
